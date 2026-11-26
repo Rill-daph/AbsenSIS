@@ -1,0 +1,22 @@
+{
+  "name": "absensi-kelas",
+  "version": "1.0.0",
+  "description": "Sistem absensi satu kelas dengan unggah surat izin (Node.js + PostgreSQL/Neon)",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:schema": "node scripts/migrate.js",
+    "db:schema:bersih": "node scripts/migrate.js --tanpa-contoh",
+    "seed": "node scripts/seed.js",
+    "seed:demo": "node scripts/seed.js --demo",
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
